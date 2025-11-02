@@ -1,0 +1,5 @@
+ivanov@mail.com:password123
+petrov@gmail.com:qwerty987
+sidorov@yandex.ru:mysecret456
+smirnova@company.com:hello2024
+kozlov@hotmail.com:testpass789
